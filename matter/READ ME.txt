@@ -1,0 +1,3 @@
+Dr. Piggly — The Science of Matter, V4
+Chapter 5 uses full-body Piggly, articulated arm gestures, and narration-driven mouth poses. Chapter order, all other videos and quiz HTML are unchanged from V3.
+Upload the extracted folder to the existing Netlify project.
